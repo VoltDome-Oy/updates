@@ -1,28 +1,11 @@
 {
   "apiVersion": 1,
   "project": "gridnord-alpha",
-  "version": "1.0.0-rc19",
-  "url": "images/382A863F71C5D77A12193191B6C060171DB4157925691EE491AB1CB6F428E028.bin",
-  "size": 1970176,
-  "sha256": "382A863F71C5D77A12193191B6C060171DB4157925691EE491AB1CB6F428E028",
-  "publishedAt": "2026-12-29T14:10:24Z",
-  "note": "Charging now starts on time even when the meter misses a reading. Notifications reach your phone away from home (turn them on in the app).",
-  "history": [
-    {
-      "version": "1.0.0-rc18",
-      "url": "images/165D4A748049AEE7F108445E721CDC48475960AA359F6C45DCEB46ED8FA6E22E.bin",
-      "size": 1970176,
-      "sha256": "165D4A748049AEE7F108445E721CDC48475960AA359F6C45DCEB46ED8FA6E22E",
-      "publishedAt": "2026-12-29T12:17:49Z",
-      "note": "Notifications can now reach your phone away from home, even when the app is closed. Turn them on in the app (0.8.0 or later)."
-    },
-    {
-      "version": "1.0.0-rc17",
-      "url": "images/8DBCAD7EECBADA2326D8372711BB8137966439D93D09672B9AAEE3941F52F299.bin",
-      "size": 1970176,
-      "sha256": "8DBCAD7EECBADA2326D8372711BB8137966439D93D09672B9AAEE3941F52F299",
-      "publishedAt": "2026-12-29T07:15:18Z",
-      "note": "Notifications can now reach your phone away from home, even when the app is closed. Turn them on in the app (0.8.0 or later)."
-    }
-  ]
+  "version": "1.0.0-rc21",
+  "url": "images/F5FB027D47488FFD913437C2CBD8D61CDC9FB7A0D9151543C43595069ED396C4.bin",
+  "size": 1839104,
+  "sha256": "F5FB027D47488FFD913437C2CBD8D61CDC9FB7A0D9151543C43595069ED396C4",
+  "publishedAt": "2026-12-29T17:00:46Z",
+  "note": "Smaller update: internal test functions and developer messages are no longer included. Charging works as before.",
+  "history": []
 }
